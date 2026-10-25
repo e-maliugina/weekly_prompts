@@ -1,0 +1,8 @@
+Chapter 14: How Docstrings Help Workflow
+
+  Docstrings are used primarily for documentation, specifically to describe what a module, class, or function does. While that's the primary purpose of docstrings, programmers also 
+use them for other purposes. The most obvious benefit of docstrings is that when someone new joins a project, they can look at the docstrings to figure out how it works. Editors 
+like VS Code attach the docstrings to function signatures and parameter descriptions and use them for return types in hover popups, saving time by providing the information up front 
+instead of someone having to search for it, as well as providing warnings and suggestions about the docstringed object. Docstrings also have a use in debugging, as the docstring is 
+saved under an object's __doc__ attribute or shown via Python's built-in help() function, letting developers inspect live code behavior directly. Modules that use docstrings to build 
+or update APIs and to create automatic, up-to-date tests exist too.
