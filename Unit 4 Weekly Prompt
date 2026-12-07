@@ -1,0 +1,9 @@
+Chapter 10: Describe refactoring and its benefits.
+
+Refactoring is the process of restructuring existing source code, changing its structure and design without adjusting its operation or adding new features. Common refactoring methods 
+include extracting functions and removing duplicate code; extracting, renaming, and reducing variables are also common when refactoring. Other ways of refactoring involve extracting and 
+consolidating classes and conditionals. Refactoring has quite a few benefits; the first one of such benefits is making maintenance and updates easier, cleaner, and more organized, making
+it simpler to modify and extend as requirements change. Breaking up long functions, renaming confusing variables, and simplifying conditionals lead to better readability and 
+comprehension; once unnecessary and overly complicated dependencies and unnecessary logic are gone, developers will be able to develop new features faster. Cleaner structure from 
+refactoring makes bugs easier to spot and fix, and small, incremental changes reduce the risk of future bugs. And while not the main goal, refactoring can sometimes help improve 
+workflow and optimize the use of resources.
