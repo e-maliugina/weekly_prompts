@@ -1,0 +1,9 @@
+Chapter 16: Discuss the differences between CSV and JSON data records. What are the best data types for CSV? The best data types for JSON?
+
+     There are many differences, but the biggest one is that Comma-Separated values (CSV) store flat, cataloged data in rows and columns, while JSON  stores tiered, nested data using
+key-value pairs. CSV is positional and mostly relies on the exact order of commas to match values to fields, and JSON simply records the field name as the key along with its value, so 
+order doesn't matter. As for data types, CSV is in plain text only, and JSON is explicitly typed and distinguishes between strings, numbers, booleans, and other data types. The last 
+difference is between the file sizes, with CSV being more compact compared to JSON. Moving on to what data types are best for what, starting with CSV, it works the  best for uniform and 
+flat datasets where every structure shares the same exact fields and doesn't require nesting. For example, spreadsheets, sensor logs, contact lists, and directories. Complex, nested, or 
+semi-structured datasets where records could vary in shape or contain nesting work best with JSON. Some examples include API responses and payloads, configuration and settings files, and 
+document-oriented databases.
